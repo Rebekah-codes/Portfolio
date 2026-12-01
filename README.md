@@ -31,9 +31,10 @@ Her experience has developed strengths in customer communication, teamwork, conf
 - HTML
 - CSS, including responsive layouts and custom visual components
 - Vanilla JavaScript for the mobile navigation and gallery filters
+- Node.js built-in HTTP server for Heroku hosting
 - Google Fonts: DM Sans and JetBrains Mono
 
-No build step or package installation is required.
+There are no third-party runtime dependencies.
 
 ## Run locally
 
@@ -44,25 +45,26 @@ No build step or package installation is required.
    ```
 
 2. Open the project folder.
-3. Open `public/index.html` in a browser, or use a local static-file server with `public/` as its document root.
+3. Run `npm start` and open `http://localhost:3000`. To use another local port, set the `PORT` environment variable first.
 
 ## Deploy to Heroku
 
-The portfolio is a static HTML, CSS, and JavaScript site. The Heroku Front-End Web Cloud Native Buildpack serves the files in `public/`; there is no application server or build step to maintain. The root-level `project.toml` configures this buildpack and the site's document root.
+The portfolio pages are static HTML, CSS, and JavaScript, served from `public/` by a small Node.js HTTP server. The root-level `package.json` lets Heroku's Node.js buildpack detect the app, and Heroku supplies the port through the `PORT` environment variable.
 
-1. In the [Heroku Dashboard](https://dashboard.heroku.com/), create a new app.
-2. Open the app's **Deploy** tab, choose **GitHub** as the deployment method, and connect the `Rebekah-codes/Portfolio` repository.
+1. In the [Heroku Dashboard](https://dashboard.heroku.com/), open the app you want to use.
+2. Open its **Deploy** tab, choose **GitHub** as the deployment method, and connect the `Rebekah-codes/Portfolio` repository.
 3. Choose the `main` branch. Enable automatic deploys if you want future pushes to GitHub to publish automatically.
 4. Trigger a manual deploy of `main` to publish the current version.
-5. After the build succeeds, open the app to get its `*.herokuapp.com` address and check the Home, Work, Gallery, About, and Contact pages.
+5. After the build succeeds, open the app's URL and check the Home, Work, Gallery, About, and Contact pages.
 
-Heroku runs this static web server in a dyno. Review the app's selected plan and billing details in your Heroku account before deploying. For Heroku's latest instructions, see [Deploying Front-End Web Apps](https://devcenter.heroku.com/articles/deploying-front-end-web) and [GitHub Integration](https://devcenter.heroku.com/articles/github-integration).
+Heroku runs the Node.js web server in a dyno. Review the app's selected plan and billing details in your Heroku account before deploying. For Heroku's latest instructions, see [Deploying Node.js Apps](https://devcenter.heroku.com/articles/deploying-nodejs) and [GitHub Integration](https://devcenter.heroku.com/articles/github-integration).
 
 ## Project structure
 
 ```text
 .
-├── project.toml     # Heroku static-site buildpack and document-root configuration
+├── package.json     # Node.js buildpack detection and start command
+├── server.js        # Small static-file web server for Heroku
 ├── public/
 │   ├── index.html   # Home page
 │   ├── work.html    # Projects, GitHub, and collaborations

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A visual gallery of design, web UI, and creative process by Rebekah Morris." />
+    <meta name="theme-color" content="#0b0d14" />
+    <title>Gallery — Rebekah Morris</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Rebekah Morris, home">RM<span>.</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+        <div class="nav-links" id="nav-links">
+          <a href="work.html">Work</a><a href="gallery.html" aria-current="page">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+          <a class="nav-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="page-hero container" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="status-dot"></span> A visual notebook</p>
+        <h1 id="page-title">The <span class="gradient-text">gallery.</span></h1>
+        <p class="page-intro">Screens, sketches, illustrations, and the little steps in between. These designed placeholders can be replaced with images of my own work.</p>
+      </section>
+      <section class="gallery-section section" aria-label="Gallery collection">
+        <div class="container">
+          <div class="gallery-toolbar">
+            <div class="gallery-filters" role="group" aria-label="Filter gallery">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work</button>
+              <button class="filter-button" type="button" data-filter="websites" aria-pressed="false">Websites &amp; UI</button>
+              <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Illustration &amp; design</button>
+              <button class="filter-button" type="button" data-filter="process" aria-pressed="false">Behind the scenes</button>
+            </div>
+            <p class="gallery-count" id="gallery-count" aria-live="polite">6 pieces</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item-tall" data-category="websites">
+              <div class="gallery-art gallery-ui-art" role="img" aria-label="Illustrated placeholder for a website or interface screenshot"><span class="gallery-art-label mono-label">PRODUCT / 01</span><span class="gallery-ui-window"><i></i><i></i><i></i><b></b><em></em><strong></strong></span></div>
+              <figcaption><span>Interface study</span><span class="mono-label">WEBSITES &amp; UI</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="design">
+              <div class="gallery-art gallery-poster-art" role="img" aria-label="Illustrated placeholder for a graphic design or poster"><span class="gallery-art-label mono-label">A STUDY IN SHAPE</span><span class="poster-shape poster-shape-one"></span><span class="poster-shape poster-shape-two"></span><span class="poster-words">MAKE<br />ROOM</span></div>
+              <figcaption><span>Colour &amp; form</span><span class="mono-label">ILLUSTRATION</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="process">
+              <div class="gallery-art gallery-process-art" role="img" aria-label="Illustrated placeholder for a behind-the-scenes process board"><span class="gallery-art-label mono-label">NOTES / ITERATIONS</span><span class="sticky-note note-one">start<br />somewhere</span><span class="sticky-note note-two">try<br />again</span><span class="process-line"></span></div>
+              <figcaption><span>From rough notes</span><span class="mono-label">PROCESS</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="websites">
+              <div class="gallery-art gallery-mobile-art" role="img" aria-label="Illustrated placeholder for a mobile app mockup"><span class="gallery-art-label mono-label">MOBILE / 02</span><span class="gallery-phone"><i></i><b></b><em></em><strong></strong><small></small></span></div>
+              <figcaption><span>Small-screen details</span><span class="mono-label">WEBSITES &amp; UI</span></figcaption>
+            </figure>
+            <figure class="gallery-item gallery-item-tall" data-category="design">
+              <div class="gallery-art gallery-illustration-art" role="img" aria-label="Illustrated placeholder for an original illustration"><span class="gallery-art-label mono-label">A LITTLE EXPERIMENT</span><span class="illustration-sun"></span><span class="illustration-hill hill-one"></span><span class="illustration-hill hill-two"></span><span class="illustration-star">✳</span></div>
+              <figcaption><span>Slow afternoon</span><span class="mono-label">ILLUSTRATION</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="process">
+              <div class="gallery-art gallery-sketch-art" role="img" aria-label="Illustrated placeholder for early website sketches"><span class="gallery-art-label mono-label">EARLY WIREFRAMES</span><span class="sketch-page"><i></i><i></i><i></i><b></b><em></em><strong></strong></span><span class="sketch-pencil"></span></div>
+              <figcaption><span>Before the pixels</span><span class="mono-label">PROCESS</span></figcaption>
+            </figure>
+          </div>
+          <p class="work-footnote gallery-note"><span aria-hidden="true">✳</span> Replace each placeholder with my own screenshots, artwork, and process photos.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer container">
+      <a class="wordmark" href="index.html" aria-label="Back to home">RM<span>.</span></a><p>Designed &amp; built with care <span aria-hidden="true">✳</span></p>
+      <div class="social-links" aria-label="Social links"><a href="https://github.com/Rebekah-codes" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="contact.html">Contact <span aria-hidden="true">↗</span></a></div>
+      <a class="back-to-top mono-label" href="gallery.html">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>

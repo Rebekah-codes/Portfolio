@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#29214b"/><stop offset="1" stop-color="#101924"/></linearGradient>
+    <linearGradient id="accent" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="790" cy="90" r="220" fill="#8b5cf6" opacity=".12"/>
+  <rect x="106" y="72" width="748" height="456" rx="18" fill="#111827" stroke="#64748b" stroke-opacity=".35"/>
+  <rect x="106" y="72" width="748" height="58" rx="18" fill="#182233"/>
+  <circle cx="137" cy="101" r="6" fill="#a78bfa"/><circle cx="157" cy="101" r="6" fill="#22d3ee"/><circle cx="177" cy="101" r="6" fill="#64748b"/>
+  <rect x="210" y="94" width="142" height="13" rx="6" fill="#cbd5e1" opacity=".65"/>
+  <text x="146" y="178" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="24" font-weight="700">Studio overview</text>
+  <text x="146" y="204" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Your work, at a glance</text>
+  <g fill="#1e293b" stroke="#334155"><rect x="146" y="231" width="190" height="92" rx="10"/><rect x="354" y="231" width="190" height="92" rx="10"/><rect x="562" y="231" width="250" height="92" rx="10"/></g>
+  <g fill="#94a3b8" font-family="Arial,sans-serif" font-size="12"><text x="164" y="256">PROJECTS</text><text x="372" y="256">VISITORS</text><text x="580" y="256">ENGAGEMENT</text></g>
+  <g fill="#f8fafc" font-family="Arial,sans-serif" font-size="25" font-weight="700"><text x="164" y="296">12</text><text x="372" y="296">8.4k</text><text x="580" y="296">76%</text></g>
+  <rect x="146" y="346" width="666" height="144" rx="10" fill="#172334" stroke="#334155"/>
+  <path d="M174 455h610M174 418h610M174 381h610" stroke="#475569" stroke-opacity=".42"/>
+  <path d="m182 447 78-22 75 13 77-51 78 22 75-42 78 8 81-38" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -988,13 +988,13 @@ h2 {
 }
 
 .project-info {
-  display: grid;
-  grid-template-columns: 1fr auto;
+  position: relative;
   padding: 22px 22px 20px;
 }
 
 .project-type {
   margin-bottom: 7px;
+  padding-right: 46px;
   color: #64748b;
   font-size: 9px;
 }
@@ -1016,13 +1016,15 @@ h2 {
 }
 
 .project-description {
-  max-width: 430px;
   margin-bottom: 16px;
   color: var(--muted);
   font-size: 12px;
 }
 
 .project-arrow {
+  position: absolute;
+  top: 22px;
+  right: 22px;
   display: grid;
   width: 34px;
   height: 34px;
@@ -2187,6 +2189,11 @@ h2 {
 
   .project-info {
     padding: 18px 16px;
+  }
+
+  .project-arrow {
+    top: 18px;
+    right: 16px;
   }
 
   .project-detail-gallery {

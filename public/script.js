@@ -61,7 +61,8 @@ projectArtworks.forEach((artwork) => {
     const image = document.createElement("img");
     image.className = "project-slide";
     image.src = source;
-    image.alt = "";
+    const imageName = source.split("/").pop()?.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ") || "project preview";
+    image.alt = `${projectName}: ${imageName}`;
     image.setAttribute("aria-hidden", "true");
     image.addEventListener("error", () => {
       console.error(`Unable to load project slideshow image: ${source}`);
@@ -100,6 +101,7 @@ projectArtworks.forEach((artwork) => {
     activeIndex = (activeIndex + availableSlides.length) % availableSlides.length;
     availableSlides.forEach((slide, index) => {
       slide.classList.toggle("is-active", index === activeIndex);
+      slide.setAttribute("aria-hidden", String(index !== activeIndex));
     });
     count.textContent = `${activeIndex + 1} / ${availableSlides.length}`;
   };
